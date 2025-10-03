@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="hi babu😉">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>my babuuu aarti 💍</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <div class="left">
+      <h1>Hey ❤️</h1>
+      <p class="subtitle">Maine apke liye kuch khaas banaya hai...</p>
+
+      <div class="message-card">
+        <h2>Tu meri zindagi mein woh hansi hai jo roz nayi subah laati hai</h2>
+        <p>Har pal tumhare saath bitana chahta hoon — kya tum meri wife banogi?</p>
+      </div>
+
+      <div class="buttons">
+        <button id="proposeBtn" class="btn primary">meri pyari babuu(yes)💍</button>
+        <button id="noBtn" class="btn ghost">espe click karo ek bar😅</button>
+      </div>
+    </div>
+
+    <div class="right">
+      <img src="{{ url_for('static', filename='images/heart.png') }}" alt="Heart" class="heart-image">
+      <img src="{{ url_for('static', filename='images/teddy.png') }}" alt="Teddy Bear" class="teddy-image">
+      <div class="heart-container" id="heartContainer"></div>
+    </div>
+  </div>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <h2>banogi na meri babuu😁</h2>
+      <p>Bas haan keh do 💖</p>
+      <div class="modal-actions">
+        <button id="yes" class="btn big">YES ❤️</button>
+        <button id="maybe" class="btn big ghost">espe click karo😂</button>
+      </div>
+    </div>
+  </div>
+
+  <audio id="romantic" src="{{ url_for('static', filename='audio/love.mp3') }}"></audio>
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
